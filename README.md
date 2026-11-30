@@ -1,6 +1,8 @@
 # SecurityCheckScript
 Automates the process of checking certain security concerns of a Unix System
 
+BE CAREFULL not to run this on something that you DIDN'T INTENDED to mess with/make use of the script on. (This is mainly directed towards devs)
+
 Run by running 
 ‘’’
 sudo bash ./start.sh
