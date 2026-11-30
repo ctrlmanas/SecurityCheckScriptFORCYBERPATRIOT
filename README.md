@@ -6,6 +6,8 @@ Run by running
 sudo bash ./start.sh
 ‘’’
 
+NO AI SLOP CODE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+I do NOT want to fix your sloppy ai code. Do not try and PR with it pls thx.
 
 TODO:
  auto disable guest account
