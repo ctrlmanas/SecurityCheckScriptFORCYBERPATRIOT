@@ -29,8 +29,13 @@ getUserAccountInformation(){
 }
 
 #$1 is list of found users in system $2 should be list of approved users
+#Exit code "2" means that the user opted out of account validity checking.
 checkUserAccountValidity(){
   local line
+  if [ "$2" = "" ] ; then
+    exit 2
+    return [2] #the user didn't want to check for account validity. So we are going to skip it.
+  fi
   while read foundUserData ; do
     local username="$(awk -F':' '{print $1}' <<< $foundUserData)"
     local validUser
